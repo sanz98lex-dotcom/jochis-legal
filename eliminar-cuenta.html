@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Eliminación de Cuenta y Datos — JO CHIS</title>
+    <style>
+        :root {
+            --bg: #ffffff;
+            --text: #1a1a1a;
+            --muted: #5a5a66;
+            --card: #f7f7fa;
+            --border: #e5e5ec;
+            --primary: #8e24aa;
+            --danger: #d32f2f;
+            --rainbow: linear-gradient(90deg, #e53935, #fb8c00, #fbc02d, #43a047, #1e88e5, #8e24aa);
+        }
+        * { box-sizing: border-box; }
+        body {
+            margin: 0;
+            padding: 0;
+            background: var(--bg);
+            color: var(--text);
+            font-family: system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            line-height: 1.65;
+            -webkit-font-smoothing: antialiased;
+        }
+        .container {
+            max-width: 780px;
+            margin: 0 auto;
+            padding: 24px 18px 48px;
+        }
+        header {
+            padding-bottom: 16px;
+            margin-bottom: 24px;
+        }
+        .brand {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            text-decoration: none;
+            color: var(--text);
+        }
+        .brand-prefix {
+            display: flex;
+            flex-direction: column;
+            align-items: flex-end;
+            line-height: 1;
+        }
+        .brand-jo {
+            font-size: 1.15rem;
+            font-weight: 900;
+            letter-spacing: 0.06em;
+            color: #1a1a1a;
+        }
+        .brand-lesbian {
+            font-size: 0.68rem;
+            font-weight: 800;
+            letter-spacing: 0.08em;
+            color: #3a3a44;
+        }
+        .brand-chis {
+            font-size: 2.2rem;
+            font-weight: 900;
+            letter-spacing: 0.04em;
+            line-height: 1;
+            background: var(--rainbow);
+            -webkit-background-clip: text;
+            background-clip: text;
+            color: transparent;
+        }
+        .rainbow-bar {
+            height: 4px;
+            width: 100%;
+            border-radius: 999px;
+            background: var(--rainbow);
+            margin-top: 14px;
+        }
+        nav {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 8px;
+            margin-top: 16px;
+        }
+        nav a {
+            display: inline-block;
+            padding: 7px 14px;
+            border-radius: 999px;
+            font-size: 0.9rem;
+            font-weight: 600;
+            text-decoration: none;
+            color: var(--text);
+            background: var(--card);
+            border: 1px solid var(--border);
+        }
+        nav a.active {
+            background: var(--primary);
+            color: #ffffff;
+            border-color: var(--primary);
+        }
+        h1 {
+            font-size: 1.75rem;
+            margin: 0 0 6px;
+            line-height: 1.25;
+        }
+        .subtitle {
+            color: var(--muted);
+            font-size: 0.95rem;
+            margin: 0 0 24px;
+        }
+        section.card {
+            background: var(--card);
+            border: 1px solid var(--border);
+            border-radius: 16px;
+            padding: 20px;
+            margin-bottom: 16px;
+        }
+        section.card h2 {
+            font-size: 1.12rem;
+            margin: 0 0 10px;
+            color: #1a1a1a;
+        }
+        section.card p {
+            margin: 0 0 10px;
+        }
+        section.card p:last-child {
+            margin-bottom: 0;
+        }
+        ol, ul {
+            margin: 8px 0 0;
+            padding-left: 20px;
+        }
+        li {
+            margin-bottom: 6px;
+        }
+        .cta-btn {
+            display: inline-block;
+            margin-top: 12px;
+            padding: 13px 20px;
+            border-radius: 12px;
+            background: var(--danger);
+            color: #ffffff !important;
+            text-decoration: none;
+            font-weight: 700;
+            font-size: 0.96rem;
+        }
+        .copy-info {
+            margin-top: 12px;
+            padding: 12px 14px;
+            background: #ffffff;
+            border: 1px dashed var(--border);
+            border-radius: 12px;
+            font-size: 0.9rem;
+        }
+        a {
+            color: var(--primary);
+        }
+        footer {
+            margin-top: 36px;
+            padding-top: 20px;
+            border-top: 1px solid var(--border);
+            color: var(--muted);
+            font-size: 0.88rem;
+        }
+        .footer-links {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 14px;
+            margin-bottom: 10px;
+        }
+        .footer-links a {
+            text-decoration: none;
+            font-weight: 600;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <a class="brand" href="./eliminar-cuenta.html" aria-label="JO CHIS">
+                <span class="brand-prefix">
+                    <span class="brand-jo">JO</span>
+                    <span class="brand-lesbian">LESBIAN</span>
+                </span>
+                <span class="brand-chis">CHIS</span>
+            </a>
+            <div class="rainbow-bar"></div>
+            <nav aria-label="Documentos legales">
+                <a href="./privacidad.html">Privacidad</a>
+                <a href="./terminos.html">Términos de Uso</a>
+                <a class="active" href="./eliminar-cuenta.html">Eliminar Cuenta</a>
+            </nav>
+        </header>
+
+        <main>
+            <h1>Eliminación de Cuenta y Datos</h1>
+            <p class="subtitle">Aplicación <strong>JO CHIS</strong> (<code>com.jochis.app</code>) • Última actualización: Noviembre 2026</p>
+
+            <section class="card">
+                <h2>Opción 1: Eliminación inmediata desde la app (Recomendada)</h2>
+                <p>Si aún tienes acceso a tu cuenta en tu dispositivo Android, puedes eliminar tu cuenta y todos tus datos de manera instantánea e irreversible:</p>
+                <ol>
+                    <li>Abre la aplicación <strong>JO CHIS</strong> e inicia sesión.</li>
+                    <li>Toca el ícono de <strong>Ajustes</strong> (engrane en la esquina superior derecha).</li>
+                    <li>Desplázate hasta el final y presiona el botón rojo <strong>"Eliminar mi cuenta y datos"</strong>.</li>
+                    <li>Confirma la eliminación en la ventana de advertencia. Tu cuenta se borrará al instante.</li>
+                </ol>
+            </section>
+
+            <section class="card">
+                <h2>Opción 2: Solicitud externa por correo electrónico</h2>
+                <p>Si ya desinstalaste la app o no puedes iniciar sesión, solicita la eliminación enviando un correo electrónico <strong>desde la misma dirección de correo con la que te registraste en JO CHIS</strong> para verificar tu identidad:</p>
+
+                <!-- CORREO DE CONTACTO Y SOPORTE (FÁCIL DE EDITAR) -->
+                <a class="cta-btn"
+                   href="mailto:aleluna080@gmail.com?subject=Solicitud%20de%20eliminaci%C3%B3n%20de%20cuenta%20-%20JO%20CHIS&body=Hola%2C%20solicito%20la%20eliminaci%C3%B3n%20permanente%20de%20mi%20cuenta%20y%20todos%20mis%20datos%20en%20la%20app%20JO%20CHIS%20(com.jochis.app).%0A%0ACorreo%20registrado%3A%20">
+                    Solicitar eliminación por correo
+                </a>
+
+                <div class="copy-info">
+                    <!-- CORREO DE CONTACTO Y SOPORTE (FÁCIL DE EDITAR) -->
+                    <div><strong>Correo de soporte:</strong> <code>aleluna080@gmail.com</code></div>
+                    <div><strong>Asunto:</strong> <code>Solicitud de eliminación de cuenta - JO CHIS</code></div>
+                </div>
+            </section>
+
+            <section class="card">
+                <h2>Qué datos se eliminan y plazos de ejecución</h2>
+                <p>Al completar la eliminación (de forma <strong>inmediata</strong> desde la app, o en un plazo máximo de <strong>7 días hábiles</strong> tras recibir tu solicitud externa por correo), se borran de forma permanente y sin retención residual:</p>
+                <ul>
+                    <li>Tu perfil público, biografía, intereses, edad y ubicación almacenada (<code>profiles</code>).</li>
+                    <li>Tu foto principal y tus fotos adicionales en el almacenamiento de perfiles (<code>avatars</code>).</li>
+                    <li>Tu historial de visitas realizadas y recibidas (<code>profile_views</code>).</li>
+                    <li>Tus registros de bloqueos (<code>blocks</code>) y reportes asociados.</li>
+                    <li>Todos tus mensajes de texto (<code>messages</code>) y las fotos o videos privados enviados en chats 1 a 1 (<code>chat-media</code>).</li>
+                    <li>Tus credenciales de acceso e identificador de autenticación (<code>auth.users</code>).</li>
+                </ul>
+                <p style="margin-top: 10px;"><em>Nota:</em> Si tienes una suscripción activa ($50 MXN / 3 meses), recuerda cancelarla también en <strong>Google Play Store → Pagos y suscripciones</strong> para evitar futuros cargos automáticos de Google Play.</p>
+            </section>
+        </main>
+
+        <footer>
+            <div class="footer-links">
+                <a href="./privacidad.html">Política de Privacidad</a>
+                <a href="./terminos.html">Términos de Uso</a>
+                <a href="./eliminar-cuenta.html">Eliminar Cuenta y Datos</a>
+                <!-- CORREO DE CONTACTO Y SOPORTE (FÁCIL DE EDITAR) -->
+                <a href="mailto:aleluna080@gmail.com">aleluna080@gmail.com</a>
+            </div>
+            <div>JO CHIS (<code>com.jochis.app</code>) • Última actualización: Noviembre 2026</div>
+        </footer>
+    </div>
+</body>
+</html>
