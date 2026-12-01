@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Estándares de Seguridad Infantil (CSAE) — JO CHIS</title>
+    <style>
+        :root {
+            --bg: #121217;
+            --text: #f2f2f7;
+            --muted: #b8b8c7;
+            --card: #1a1a22;
+            --surface-alt: #262632;
+            --border: #2e2e3a;
+            --primary: #ab47bc;
+            --primary-soft: #ce93d8;
+            --danger-bg: #3a1519;
+            --danger-border: #991b1b;
+            --danger-text: #fecaca;
+            --rainbow: linear-gradient(90deg, #e53935, #fb8c00, #fbc02d, #43a047, #1e88e5, #8e24aa);
+        }
+        * { box-sizing: border-box; }
+        body {
+            margin: 0;
+            padding: 0;
+            background: var(--bg);
+            color: var(--text);
+            font-family: system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            line-height: 1.65;
+            -webkit-font-smoothing: antialiased;
+        }
+        .container {
+            max-width: 780px;
+            margin: 0 auto;
+            padding: 24px 18px 48px;
+        }
+        header {
+            padding-bottom: 16px;
+            margin-bottom: 24px;
+        }
+        .brand {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            text-decoration: none;
+            color: var(--text);
+        }
+        .brand-prefix {
+            display: flex;
+            flex-direction: column;
+            align-items: flex-end;
+            line-height: 1;
+        }
+        .brand-jo {
+            font-size: 1.15rem;
+            font-weight: 900;
+            letter-spacing: 0.06em;
+            color: #ffffff;
+        }
+        .brand-lesbian {
+            font-size: 0.68rem;
+            font-weight: 800;
+            letter-spacing: 0.08em;
+            color: var(--muted);
+        }
+        .brand-chis {
+            font-size: 2.2rem;
+            font-weight: 900;
+            letter-spacing: 0.04em;
+            line-height: 1;
+            background: var(--rainbow);
+            -webkit-background-clip: text;
+            background-clip: text;
+            color: transparent;
+        }
+        .rainbow-bar {
+            height: 4px;
+            width: 100%;
+            border-radius: 999px;
+            background: var(--rainbow);
+            margin-top: 14px;
+        }
+        nav {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 8px;
+            margin-top: 16px;
+        }
+        nav a {
+            display: inline-block;
+            padding: 7px 14px;
+            border-radius: 999px;
+            font-size: 0.9rem;
+            font-weight: 600;
+            text-decoration: none;
+            color: var(--text);
+            background: var(--card);
+            border: 1px solid var(--border);
+        }
+        nav a.active {
+            background: var(--primary);
+            color: #ffffff;
+            border-color: var(--primary);
+        }
+        h1 {
+            font-size: 1.75rem;
+            margin: 0 0 6px;
+            line-height: 1.25;
+            color: #ffffff;
+        }
+        .subtitle {
+            color: var(--muted);
+            font-size: 0.95rem;
+            margin: 0 0 24px;
+        }
+        section.card {
+            background: var(--card);
+            border: 1px solid var(--border);
+            border-radius: 16px;
+            padding: 20px;
+            margin-bottom: 16px;
+        }
+        section.card h2 {
+            font-size: 1.12rem;
+            margin: 0 0 10px;
+            color: #ffffff;
+        }
+        section.card p {
+            margin: 0 0 10px;
+        }
+        section.card p:last-child {
+            margin-bottom: 0;
+        }
+        ul {
+            margin: 8px 0 0;
+            padding-left: 20px;
+        }
+        li {
+            margin-bottom: 6px;
+        }
+        .danger-box {
+            background: var(--danger-bg);
+            border: 1px solid var(--danger-border);
+            border-radius: 14px;
+            padding: 16px 18px;
+            margin-top: 8px;
+            color: var(--danger-text);
+        }
+        .contact-box {
+            background: var(--surface-alt);
+            border: 1px solid var(--border);
+            border-radius: 14px;
+            padding: 16px 18px;
+            margin-top: 10px;
+        }
+        code {
+            background: var(--surface-alt);
+            padding: 2px 6px;
+            border-radius: 6px;
+            font-size: 0.9em;
+            color: #f3e5f5;
+        }
+        a {
+            color: var(--primary-soft);
+        }
+        footer {
+            margin-top: 36px;
+            padding-top: 20px;
+            border-top: 1px solid var(--border);
+            color: var(--muted);
+            font-size: 0.88rem;
+        }
+        .footer-links {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 14px;
+            margin-bottom: 10px;
+        }
+        .footer-links a {
+            text-decoration: none;
+            font-weight: 600;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <a class="brand" href="./seguridad-infantil.html" aria-label="JO CHIS">
+                <span class="brand-prefix">
+                    <span class="brand-jo">JO</span>
+                    <span class="brand-lesbian">LESBIAN</span>
+                </span>
+                <span class="brand-chis">CHIS</span>
+            </a>
+            <div class="rainbow-bar"></div>
+            <nav aria-label="Documentos legales">
+                <a href="./privacidad.html">Privacidad</a>
+                <a href="./terminos.html">Términos de Uso</a>
+                <a href="./eliminar-cuenta.html">Eliminar Cuenta</a>
+                <a class="active" href="./seguridad-infantil.html">Seguridad Infantil (CSAE)</a>
+            </nav>
+        </header>
+
+        <main>
+            <h1>Estándares de Seguridad Infantil (CSAE) — JO CHIS</h1>
+            <p class="subtitle">Aplicación <strong>JO CHIS</strong> (<code>com.jochis.app</code>) • Última actualización: 30 de noviembre de 2026</p>
+
+            <section class="card">
+                <h2>1. Tolerancia cero frente a CSAE y CSAM</h2>
+                <div class="danger-box">
+                    <strong>Política estricta de Tolerancia Cero:</strong> En <strong>JO CHIS</strong> está absolutamente prohibido cualquier contenido, conducta, captación (<em>grooming</em>), intercambio o solicitud relacionada con la Explotación y Abuso Sexual Infantil (<strong>CSAE</strong>) o Material de Abuso Sexual Infantil (<strong>CSAM</strong>).
+                </div>
+                <ul style="margin-top: 12px;">
+                    <li><strong>Eliminación inmediata:</strong> Todo perfil, mensaje, foto, video o cuenta que infrinja o intente infringir esta norma es eliminado de forma inmediata y permanente, bloqueando el acceso del infractor a la plataforma.</li>
+                    <li><strong>Preservación y notificación a autoridades:</strong> Cuando corresponda legalmente, preservamos los registros técnicos aplicables y reportamos de inmediato los incidentes y evidencias ante las autoridades policiales competentes y organismos especializados de protección infantil (como el NCMEC).</li>
+                </ul>
+            </section>
+
+            <section class="card">
+                <h2>2. Restricción estricta de edad (18+)</h2>
+                <p><strong>JO CHIS</strong> es una aplicación de citas y conexión social diseñada <strong>exclusivamente para personas adultas mayores de 18 años</strong>.</p>
+                <ul>
+                    <li><strong>Acceso prohibido a menores:</strong> Ninguna persona menor de 18 años está autorizada a registrarse, crear un perfil ni utilizar la aplicación.</li>
+                    <li><strong>Controles obligatorios de ingreso:</strong> Durante el registro se exige la declaración explícita de edad mínima (18+) y la aceptación obligatoria de nuestras normas de seguridad, además de verificación de presencia en vivo mediante procesamiento local (Google ML Kit) para disuadir cuentas automatizadas o suplantación.</li>
+                    <li><strong>Suspensión por sospecha de minoría de edad:</strong> Cualquier cuenta reportada o detectada con indicios de pertenecer a una persona menor de 18 años es suspendida y eliminada de inmediato.</li>
+                </ul>
+            </section>
+
+            <section class="card">
+                <h2>3. Prevención, moderación y mecanismos de reporte</h2>
+                <p>JO CHIS integra herramientas accesibles y gratuitas dentro de la aplicación para proteger a la comunidad en todo momento:</p>
+                <ul>
+                    <li><strong>Botones visibles de Reporte y Bloqueo:</strong> Cada perfil y cada conversación 1 a 1 incluye opciones directas para <strong>Reportar perfil o mensaje</strong> (incluyendo la categoría específica <em>"Posible menor de 18 años"</em>) y <strong>Bloquear usuario</strong> de forma bilateral e inmediata.</li>
+                    <li><strong>Moderación automática preventiva:</strong> Cuando un perfil acumula 3 reportes de usuarias verificadas distintas en un periodo de 24 horas, el sistema lo oculta automáticamente de la cuadrícula de descubrimiento para su revisión prioritaria.</li>
+                    <li><strong>Revisión y medidas correctivas:</strong> Las denuncias de seguridad infantil y conductas inapropiadas se revisan de forma prioritaria aplicando medidas correctivas que incluyen la retirada de contenido, expulsión permanente de cuentas y notificación a las autoridades cuando aplique.</li>
+                </ul>
+            </section>
+
+            <section class="card">
+                <h2>4. Punto de contacto designado (CSAE / CSAM)</h2>
+                <p>Para cualquier consulta, notificación urgente o reporte relacionado con nuestros estándares de seguridad infantil, prevención y cumplimiento frente a CSAE/CSAM, hemos designado el siguiente canal directo:</p>
+                <div class="contact-box">
+                    <!-- PUNTO DE CONTACTO DESIGNADO CSAE/CSAM -->
+                    <div><strong>Correo oficial de cumplimiento y seguridad infantil:</strong></div>
+                    <div style="margin-top: 6px;">
+                        <a href="mailto:alexanderestrella970@gmail.com"><strong><code>alexanderestrella970@gmail.com</code></strong></a>
+                    </div>
+                </div>
+                <p style="margin-top: 10px;">También puedes reportar cualquier incidente directamente dentro de la aplicación mediante el botón <strong>Reportar</strong> en el perfil o chat correspondiente.</p>
+            </section>
+        </main>
+
+        <footer>
+            <div class="footer-links">
+                <a href="./privacidad.html">Política de Privacidad</a>
+                <a href="./terminos.html">Términos de Uso</a>
+                <a href="./eliminar-cuenta.html">Eliminar Cuenta y Datos</a>
+                <a href="./seguridad-infantil.html">Seguridad Infantil (CSAE)</a>
+                <a href="mailto:alexanderestrella970@gmail.com">alexanderestrella970@gmail.com</a>
+            </div>
+            <div>JO CHIS (<code>com.jochis.app</code>) • Estándares de Seguridad Infantil • 30 de noviembre de 2026</div>
+        </footer>
+    </div>
+</body>
+</html>
